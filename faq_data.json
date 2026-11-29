@@ -127,12 +127,36 @@
         "id": "77f1c2e812e6af90"
       },
       {
+        "frage": "Wie füge ich weitere Zählpunkte für ein Mitglied hinzu, wenn der Button 'Registrieren' ausgegraut ist?",
+        "antwort": "<p>Bitte die Teilnehmerliste anfordern. Prozesse → Teilnehmerliste anfordern. Nach Erhalt wird die Consent-ID automatisch eingetragen und weitere Zählpunkte können hinzugefügt werden.</p>",
+        "kategorie": "Mitglieder",
+        "count": 1,
+        "added": "2026-11-29",
+        "id": "fbd371f75486689f"
+      },
+      {
         "frage": "Wie kann ich den Teilnahmfaktor auf 0 stellen oder eine Mitgliedschaft beenden?",
         "antwort": "<p><strong>TNF 0 geht nicht, mindestens 1 einstellen. Mitgliedschaft beenden geht über Prozesse-Menü + Zählpunkt abmelden.</strong></p><p>Wenn es weiter Probleme gibt, schreibe bitte ein Ticket.</p>",
         "kategorie": "Mitglieder",
         "count": 1,
         "added": "2026-09-06",
         "id": "b4192b0abaff2020"
+      },
+      {
+        "frage": "Wie kann man einen Mitglied, der Privatkonkurs angemeldet hat, behandeln?",
+        "antwort": "<p>Den Teilnahmefaktor auf 1% reduzieren und die Mitgliedschaft beenden. Alternativ kann der Zählpunkt inaktiv gestellt werden.</p>",
+        "kategorie": "Mitglieder",
+        "count": 1,
+        "added": "2026-11-29",
+        "id": "db325700f7d68302"
+      },
+      {
+        "frage": "Wie kann man einen Zählpunkt für eine bestimmte Zeit inaktiv setzen?",
+        "antwort": "<p>Technisch gesehen kann der Teilnahmefaktor auf 1% reduziert werden, um den Zählpunkt für eine bestimmte Zeit inaktiv zu stellen.</p>",
+        "kategorie": "Mitglieder",
+        "count": 1,
+        "added": "2026-11-29",
+        "id": "48f2be0606637a40"
       },
       {
         "frage": "Wie fordere ich fehlende Energiedaten an, wenn Summen nicht stimmen?",
@@ -306,6 +330,14 @@
         "id": "85a3e7e2c6a27570"
       },
       {
+        "frage": "Wie ändere ich das hinterlegte EEG-Modell?",
+        "antwort": "<p>Die Änderung des EEG-Modells wird automatisch durchgeführt, sobald die Daten vom Netzbetreiber im System angekommen sind.</p>",
+        "kategorie": "Zählpunkte/Netzbetreiber",
+        "count": 1,
+        "added": "2026-11-29",
+        "id": "921e548e1835b025"
+      },
+      {
         "frage": "Was bedeuten die Datenqualitäts-Stufen L0/L1/L2/L3 im Energiedatenreport?",
         "antwort": "<ul><li>L0 = keine Daten vorhanden</li><li>L1 = gültige Echtwerte</li><li>L2 = Ersatzwert (zur Abrechnung geeignet, meist gelb)</li><li>L3 = Ersatzwert <strong>nicht</strong> zur Abrechnung geeignet (rot)</li></ul><p>Für eine saubere Abrechnung sollten keine L0/L3-Werte mehr vorhanden sein – vorher gezielt nachfordern.</p>",
         "kategorie": "Abrechnung",
@@ -313,18 +345,18 @@
         "id": "940a4fa3f15f23da"
       },
       {
+        "frage": "Wie funktioniert der SEPA-Lastschrift-Export im Portal?",
+        "antwort": "<p>In den EEG-Einstellungen den Schalter 'SEPA aktiv' setzen, dann erscheint bei der Abrechnung ein SEPA-Button statt des Excel-Downloads. <strong>Voraussetzung:</strong> IBAN, BIC, Kontoinhaber, Creditor-ID bzw. Mandatsdaten sind vollständig gepflegt; nur Mitglieder mit aktivierter Einzugsart (CORE/B2B) werden in die XML-Datenträger aufgenommen.</p>",
+        "kategorie": "Abrechnung",
+        "count": 6,
+        "id": "c2c42dbfcaa162a4"
+      },
+      {
         "frage": "Sind Mandatsreferenz und Mandatsdatum bei SEPA Pflichtfelder?",
         "antwort": "<p><strong>Ja:</strong> Mandatsdatum = Datum der Unterschrift auf der Einzugsermächtigung (per Kalender auswählen), Mandatsreferenz = eindeutige Nummer, üblicherweise die Mitgliedsnummer. Nur der Bankname darf leer bleiben. Liegt das Formular noch nicht vor, vorübergehend das aktuelle Datum verwenden und später korrigieren.</p>",
         "kategorie": "Abrechnung",
         "count": 5,
         "id": "d8822b17da003b46"
-      },
-      {
-        "frage": "Wie funktioniert der SEPA-Lastschrift-Export im Portal?",
-        "antwort": "<p>In den EEG-Einstellungen den Schalter 'SEPA aktiv' setzen, dann erscheint bei der Abrechnung ein SEPA-Button statt des Excel-Downloads. <strong>Voraussetzung:</strong> IBAN, BIC, Kontoinhaber, Creditor-ID bzw. Mandatsdaten sind vollständig gepflegt; nur Mitglieder mit aktivierter Einzugsart (CORE/B2B) werden in die XML-Datenträger aufgenommen.</p>",
-        "kategorie": "Abrechnung",
-        "count": 5,
-        "id": "c2c42dbfcaa162a4"
       },
       {
         "frage": "Wie kontrolliere ich vor der Abrechnung, ob die Energiedaten vollständig sind?",
