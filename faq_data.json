@@ -266,6 +266,14 @@
         "id": "0e35ebd0a7213521"
       },
       {
+        "frage": "Ich habe mehrere Zählpunkte der EEG hinzugefügt, aber es wird keine Anfrage an den Netzbetreiber verschickt. Was muss ich hier machen?",
+        "antwort": "<p>Überprüfen Sie, ob die Zählpunkte korrekt eingerichtet sind und die Daten für den Netzbetreiber vollständig sind. Stellen Sie sicher, dass die Aktivierungsdatum korrekt eingetragen wurde und überprüfen Sie die Einstellungen im <code>Prozesse → Zählpunkte</code>-Menü.</p>",
+        "kategorie": "Zählpunkte/Netzbetreiber",
+        "count": 1,
+        "added": "2026-12-06",
+        "id": "9fdfbd85c852eb7b"
+      },
+      {
         "frage": "Kann ich Zählpunkte, die ab 1.1.2027 in der EEG eingebunden sein sollen, jetzt schon erfassen und steuern, damit der Besitzer sie am 31.12.2026 freischaltet?",
         "antwort": "<p>Ja, Sie können die Zählpunkte jetzt erfassen und die Aktivierung für den 31.12.2026 vorsehen. Die Mitglieder können in der EEG faktura hinterlegt werden und die Aktivierung terminiert.</p>",
         "kategorie": "Zählpunkte/Netzbetreiber",
@@ -1350,6 +1358,14 @@
         "id": "942d3264f9c51b43"
       },
       {
+        "frage": "Kann ich Mitgliedstarife in EEG Faktura hinterlegen?",
+        "antwort": "<p>Nein, Mitgliedstarife werden bei EEG Faktura nicht unterstützt. Deaktivieren Sie den Haken bei <code>Einstellungen → Verschiedenes</code> für die Prüfung des Mitgliedsbeitrags.</p>",
+        "kategorie": "Einrichtung",
+        "count": 1,
+        "added": "2026-12-06",
+        "id": "87ecfb346bbe367f"
+      },
+      {
         "frage": "Wie nutze ich das Tool für mehrere Energiegemeinschaften parallel?",
         "antwort": "<p>Mehrere EEGs werden derzeit offiziell nicht unterstützt (Mandantenfähigkeit auf der Roadmap).</p><p>Workaround:</p><ol><li>Programmverzeichnis kopieren</li><li>Ordnernamen anpassen</li><li>Die EXE im kopierten Verzeichnis starten</li><li>Bei Updates die neuen Programmdateien manuell in alle Kopien übertragen</li></ol>",
         "kategorie": "Einrichtung",
@@ -1466,7 +1482,7 @@
         "frage": "Kann das Tool die korrekten USt-Buchungscodes für die Buchhaltung ermitteln?",
         "antwort": "<p>Ja, die Buchungscodes (<code>§6/1 Z27</code> Kleinunternehmer vs. <code>§19/1d</code> Reverse Charge) sind in Österreich fix definiert. In den Tool-Voreinstellungen nur angeben, ob die EEG umsatzsteuerpflichtig ist, dann werden die passenden Codes berechnet. Reverse-Charge-Mitglieder erkennt das Tool an der hinterlegten UID.</p>",
         "kategorie": "Steuer/USt",
-        "count": 2,
+        "count": 3,
         "id": "155ababa38d49784"
       },
       {
@@ -1603,6 +1619,14 @@
       }
     ],
     "spezial": [
+      {
+        "frage": "Wie behebe ich den Fehler 'Der Wert darf nicht NULL sein' beim Import von Stammdaten?",
+        "antwort": "<p>Stellen Sie sicher, dass alle notwendigen Felder wie die Kontonummer ausgefüllt sind. Wenn der Fehler weiterhin auftritt, senden Sie einen Screenshot an den Support.</p>",
+        "kategorie": "Einrichtung",
+        "count": 1,
+        "added": "2026-12-06",
+        "id": "5d8f53e04e45648d"
+      },
       {
         "frage": "Nach Mieterwechsel gibt es fehlerhafte Daten im Tool – was beachten?",
         "antwort": "<p>Bei Mieterwechsel meldet der Netzbetreiber den ZP ab und den Nachmieter neu an; die Faktura ordnet das korrekt zu, aber bei der API-Abfrage werden nur ZP-Nummern angeliefert, wodurch ältere Zuordnungen verloren gehen können. Solche Import-Änderungen (Feature ab <code>Version 1.8.8</code>) vor produktivem Einsatz gut testen.</p>",
