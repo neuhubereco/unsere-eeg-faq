@@ -290,6 +290,14 @@
         "id": "668a235d54c82356"
       },
       {
+        "frage": "Warum werden keine Daten im EEG Faktura Portal angezeigt, obwohl die Zählpunkte bereits angelegt sind?",
+        "antwort": "<p>Stellen Sie sicher, dass die Zählpunkte für einen zukünftigen Zeitpunkt (z.B. 1.1.2027) korrekt vorab angelegt wurden. Wenn die Daten für den aktuellen Zeitpunkt noch nicht verfügbar sind, warten Sie bis zu diesem Zeitpunkt oder kontaktieren Sie den Support für eine vorzeitige Aktivierung.</p>",
+        "kategorie": "Zählpunkte/Netzbetreiber",
+        "count": 1,
+        "added": "2026-12-20",
+        "id": "5d8719d01e046444"
+      },
+      {
         "frage": "Was tun bei einer Fehlermeldung beim Import von Energie-Daten in EEG-Faktura?",
         "antwort": "<p>Überprüfen Sie, ob die betroffenen Zählpunkte (ZP) in der Meldung korrekt sind und ob das Aktiv-/Inaktiv-Datum mit Ihren Aufzeichnungen übereinstimmt. Falls Zweifel bestehen, die ZP-Liste über EEG-Faktura anfordern und abgleichen.</p>",
         "kategorie": "Zählpunkte/Netzbetreiber",
